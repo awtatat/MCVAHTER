@@ -46,7 +46,7 @@ def build_embed(is_online: bool, status=None) -> discord.Embed:
 
         motd_text = clean_motd(status.motd)
         if motd_text:
-            embed.add_field(name="Описание (MOTD)", value=f"```{motd_text}```", inline=False)
+            embed.add_field(name="Описание", value=f"```{motd_text}```", inline=False)
     else:
         embed = discord.Embed(
             title="📊 Мониторинг сервера",
@@ -62,7 +62,7 @@ def build_embed(is_online: bool, status=None) -> discord.Embed:
             inline=False,
         )
 
-    embed.set_footer(text="Автообновление каждые 30 сек.")
+    embed.set_footer(text="Обновление каждые 30 сек.")
     return embed
 
 
